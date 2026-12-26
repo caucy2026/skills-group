@@ -32,6 +32,6 @@ description: 通过 VibeKits 远程仿真在 Windows 58 以 8 GiB 独立任务�
 python3 -B scripts/check_skill.py
 ```
 
-如需全局使用，检查同名技能差异后把整个目录复制到当前电脑的 Codex 技能根目录，保留 references 和 scripts。自检命令从最新 VibeKits 仓库根执行。
+如需全局使用，检查同名技能差异后把整个目录复制到当前电脑的 Codex 技能根目录，保留 references 和 scripts。独立自检在技能目录执行。若要同时核对打包参数，请从最新 VibeKits 仓库根运行本技能检查器的绝对路径。
 
 新接手者从[编译手册第 1 节](references/build.md)做真实只读检查，留本次身份比对结论、空间和工具缺口。Windows 当前用户和仿真权限以平台为准。如果本机有 `vibekits-remote-simulator`、`kemi-windows-device-lab`、`kemi-windows-remote-signing`、`vibekits-release-error-preflight`、`kemi-storage-cleanup`，按相应阶段读取；双机编译签名用 `kemi-windows-two-node-release`，不套单机目录。
