@@ -1,5 +1,8 @@
 # 在本机写代码，借房间里的 Windows 编译
 
+- [Windows58 单机编译与签名](../vibekits-windows-build-sign/SKILL.md) · [8 GiB 独立编译与断线续查](../vibekits-windows-build-sign/references/independent-build.md)。
+
+
 ## 先明确要借什么
 
 编写代码的电脑和编译电脑可以不同。你的 Codex 可以在本机分析和编辑，把冻结源码交给获授权的 Windows 设备，用那台机器已有的编译器/SDK构建，再取回产物。目标没有模型Key也能提供已获授权的确定性构建能力，不必给它复制你的Key。
